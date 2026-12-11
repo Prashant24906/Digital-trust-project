@@ -1,7 +1,0 @@
-python-whois
-dnspython
-joblib
-pandas
-scikit-learn
-requests
-colorama
